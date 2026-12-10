@@ -11,14 +11,15 @@ saffron and jasmine on top, amberwood and ambergris in the heart, fir
 balsam, cedar, sugar cane, ambroxan and oakmoss in the base. It gives
 the materials and where to find them, proportions in drops, the blend
 order (top, then heart, then base), dilution to about 20% in perfumer's
-alcohol, a 4-week maceration, and plain notes on wearing and storing.
+alcohol, a 4-week maceration, and plain notes on wearing and storing
+(including a patch test first).
 
 ## How it works
 
 `main.py` (Python 3.13, standard library only) writes the recipe to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
 Deterministic: no randomness, no clock, no network. Atomic write
-(temp file + `os.replace`) and mode `0644`. The output is 821 UTF-8
+(temp file + `os.replace`) and mode `0644`. The output is 857 UTF-8
 characters, no trailing newline.
 
 ## Verify
@@ -30,4 +31,4 @@ sha256sum /tmp/out1/entry.txt /tmp/out2/entry.txt  # identical
 ```
 
 Expected output sha256:
-`c91b8117e4fd1ebd4b2a6f4ed9241d369f0c80669e71590e73c4d997685f4aed`
+`61e32da561e3b146370202d4957d6dd0623e8fec645e8dc6ae522df2fdde7436`
