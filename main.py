@@ -15,7 +15,7 @@ Blend, in drops into a 10 ml bottle, top first, then heart, then base: saffron 4
 
 Dilute: top up with perfumer's alcohol to about 20% concentrate (2 ml blend + 8 ml alcohol). Macerate 4 weeks in a cool dark place, shaking weekly.
 
-Wear: 1-2 sprays on warm skin; it blooms for hours. Store upright, away from light and heat; use within a year."""
+Wear: patch-test on one wrist first, then 1-2 sprays on warm skin; it blooms for hours. Store upright, away from light and heat; use within a year."""
 
 
 def main() -> None:
